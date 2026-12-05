@@ -16,7 +16,7 @@ menu:
 
 В этом разделе собраны материалы и разборы по защите инфраструктуры, сетевой безопасности, криптографии, харденингу операционных систем и соблюдению требований по защите данных.
 
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/8f87d351-1bfb-44b6-a8e4-ff6c0250fd4e" />
+<img style="width: 50%; min-width: 280px; max-width: 100%; height: auto; display: block; margin: 16px auto;" alt="InfoSecurity" src="https://github.com/user-attachments/assets/8f87d351-1bfb-44b6-a8e4-ff6c0250fd4e" />
 
 **Список статей раздела:**
 
