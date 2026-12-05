@@ -13,8 +13,7 @@ menu:
     name: Introduction
     weight: 1
 ---
-
-<img alt="logo" src="https://github.com/user-attachments/assets/abdf080d-3f81-4dce-a47e-f4de98d43453" style="width: 50%; min-width: 280px; max-width: 100%; height: auto; display: block; margin: 16px auto;" />
+<img style="width: 50%; min-width: 280px; max-width: 100%; height: auto; display: block; margin: 16px auto;" alt="Logo" src="https://github.com/user-attachments/assets/a39cbce6-ad98-4ef3-a11e-f2bc074747c6" />
 
 Добро пожаловать в **Larisa Whishper Personal Blog Research** — пространство на стыке строгой инженерии и свободного поиска идей.
 
