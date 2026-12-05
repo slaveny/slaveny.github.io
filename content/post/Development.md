@@ -1,5 +1,6 @@
 ---
 title: "Разработка"
+weight: 2
 description: ""
 date: "2025-05-25T17:31:17+03:00"
 thumbnail: ""
