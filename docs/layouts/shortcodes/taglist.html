@@ -1,0 +1,20 @@
+{{- $tag := .Get "tag" | lower -}}
+{{- $current := .Page.RelPermalink -}}
+<ul>
+{{- range .Site.RegularPages -}}
+  {{- if ne .RelPermalink $current -}}
+    {{- $hasTag := false -}}
+    {{- range .Params.tags -}}
+      {{- if eq (lower .) $tag -}}
+        {{- $hasTag = true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $hasTag -}}
+      <li style="margin-bottom: 12px;">
+        <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
+        {{- if .Description }} — {{ .Description }}{{ end -}}
+      </li>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+</ul>
