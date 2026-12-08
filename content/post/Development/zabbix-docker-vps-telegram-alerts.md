@@ -90,7 +90,7 @@ services:
       POSTGRES_DB: ${POSTGRES_DB}
       PHP_TZ: ${PHP_TZ}
     ports:
-      - "127.0.0.1:8081:8080"
+      - "127.0.0.1:8081:8081"
     depends_on:
       - zabbix-server
       - zabbix-db
