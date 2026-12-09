@@ -1,4 +1,4 @@
-/* === 1. ТЕМА ПО УМОЛЧАНИЮ: СИНЕ-МЕТАЛЛИЧЕСКАЯ (ТЁМНАЯ) === */
+/* === 1. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА (ПО УМОЛЧАНИЮ) === */
 :root {
     --bg-outer: #090e17;
     --bg-card: #101927;
@@ -13,43 +13,42 @@
     --btn-text-hover: #070b12;
 }
 
-/* === 2. БОРДОВО-ГОРЧИЧНАЯ ТЕМА (ПОД КРАСНЫЕ ОБЛОЖКИ РАЗДЕЛОВ) === */
+/* === 2. БОРДОВО-ГОРЧИЧНАЯ ТЕМА === */
 body.theme-burgundy {
     --bg-outer: #160a0d;
     --bg-card: #211014;
     --bg-bar: #110709;
     --bg-code: #180b0e;
     --border-color: #3d1d24;
-    --accent: #e5a93c;          /* тёплый горчично-золотой акцент */
-    --accent-hover: #9f1239;    /* насыщенный бордовый при наведении */
-    --text-main: #f3e8e6;       /* мягкий тёплый светлый текст */
+    --accent: #e5a93c;
+    --accent-hover: #9f1239;
+    --text-main: #f3e8e6;
     --text-heading: #fff8f6;
     --text-muted: #bfa3a7;
     --btn-text-hover: #160a0d;
 }
 
-/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА (ГЛУБОКИЙ ТИЛ / МОРСКОЙ МЕТАЛЛИК) === */
+/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА === */
 body.theme-teal {
     --bg-outer: #071416;
     --bg-card: #0d2124;
     --bg-bar: #050f11;
     --bg-code: #09181b;
     --border-color: #183a3f;
-    --accent: #2dd4bf;          /* чистый бирюзово-изумрудный акцент */
-    --accent-hover: #0f766e;    /* глубокий сине-зелёный */
-    --text-main: #e2f1f0;       /* светлый прохладный текст */
+    --accent: #2dd4bf;
+    --accent-hover: #0f766e;
+    --text-main: #e2f1f0;
     --text-heading: #f4fbfb;
     --text-muted: #8fb3b0;
     --btn-text-hover: #050f11;
 }
 
-/* === ПРИМЕНЕНИЕ ПЕРЕМЕННЫХ КО ВСЕМ ЭЛЕМЕНТАМ MAINROAD === */
+/* === ПРИМЕНЕНИЕ ЦВЕТОВ === */
 html, body {
     overflow-x: hidden !important;
     width: 100% !important;
     background-color: var(--bg-outer) !important;
     color: var(--text-main) !important;
-    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .header,
@@ -57,11 +56,17 @@ html, body {
 .footer--content {
     background-color: var(--bg-card) !important;
     color: var(--text-main) !important;
-    transition: background-color 0.25s ease;
 }
 
 .container--outer {
     box-shadow: 0 4px 28px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Внутренние контейнеры шапки и футера всегда на 100% ширины внешней рамки */
+.header__container,
+.footer__container {
+    max-width: 100% !important;
+    width: 100% !important;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -91,12 +96,13 @@ a:hover,
     background: var(--accent) !important;
 }
 
-/* Меню и кнопки */
 .menu,
 .menu__btn,
 .menu__list,
 .footer {
     background-color: var(--bg-bar) !important;
+    width: 100% !important;
+    max-width: 100% !important;
 }
 
 .menu {
@@ -106,7 +112,8 @@ a:hover,
 .menu__item:hover,
 .menu__item--active,
 .btn:hover,
-.widget-taglist__link:hover {
+.widget-taglist__link:hover,
+.pagination__item--current {
     background-color: var(--accent-hover) !important;
     color: #ffffff !important;
 }
@@ -117,11 +124,6 @@ a:hover,
     border: 1px solid var(--border-color) !important;
 }
 
-.js .menu__btn--active {
-    color: var(--accent) !important;
-}
-
-/* Код, цитаты, рамки и виджеты */
 pre, code {
     background-color: var(--bg-code) !important;
     border-color: var(--border-color) !important;
@@ -157,7 +159,7 @@ hr,
     border: 1px solid var(--border-color) !important;
 }
 
-/* Панель переключения 3 тем в подвале */
+/* Кнопки выбора темы в подвале */
 .theme-switcher-wrap {
     margin-top: 12px;
     display: flex;
@@ -166,28 +168,26 @@ hr,
 }
 
 .theme-toggle-btn {
-    background: transparent;
-    color: var(--accent);
-    border: 1px solid var(--accent);
-    padding: 5px 12px;
-    border-radius: 4px;
-    font-size: 12px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: all 0.2s ease;
+    background: transparent !important;
+    color: var(--accent) !important;
+    border: 1px solid var(--accent) !important;
+    padding: 5px 12px !important;
+    border-radius: 4px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
 }
 
 .theme-toggle-btn:hover,
 .theme-toggle-btn.is-active {
-    background: var(--accent);
-    color: var(--btn-text-hover);
+    background: var(--accent) !important;
+    color: var(--btn-text-hover) !important;
 }
 
 /* === АДАПТИВНАЯ ШАПКА И КАРТИНКИ === */
 .logo {
     padding: 18px 12px !important;
     width: 100% !important;
-    box-sizing: border-box !important;
 }
 
 .logo__link,
@@ -204,13 +204,6 @@ hr,
     line-height: 1.2 !important;
 }
 
-.menu,
-.menu__btn,
-.menu__list {
-    width: 100% !important;
-    max-width: 100% !important;
-}
-
 .post__content img {
     width: 50% !important;
     min-width: 260px;
@@ -221,7 +214,7 @@ hr,
 }
 
 @media screen and (min-width: 1200px) {
-    .container {
+    .container--outer {
         max-width: 1600px !important;
         width: 90% !important;
     }
