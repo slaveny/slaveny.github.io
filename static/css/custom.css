@@ -1,67 +1,70 @@
-/* === 1. ГОРЧИЧНО-БОРДОВАЯ ТЕМА (ПО УМОЛЧАНИЮ — ПО ВАШЕЙ РАЗМЕТКЕ) === */
+/* === 1. БОРДОВО-ГОРЧИЧНАЯ ТЕМА (СБАЛАНСИРОВАННАЯ И ГАРМОНИЧНАЯ) === */
 :root {
-    --bg-outer: #231317;
-    --bg-card: #1a0d10;
-    --bg-header: linear-gradient(135deg, #d6a224 0%, #b58312 100%); /* горчичный фон шапки (1) */
-    --logo-title-color: #7a091a;    /* красный заголовок (RED!) */
-    --logo-sub-color: #fce7eb;      /* розоватый подзаголовок (2) */
-    --menu-bg: #e5b232;             /* жёлто-горчичное меню (3) */
-    --menu-text: #2b070e;           /* контрастный тёмно-бордовый текст пунктов меню */
-    --menu-border-bottom: #634606;  /* тёмная горчичная полоска под меню (3) */
-    --bg-bar: #6b1426;              /* бордовый для кнопок, значка тега и рамок */
-    --bg-bar-dark: #4a0d1a;
-    --bg-code: #14090c;
-    --border-color: #7c1d32;
-    --accent: #f2c46d;
-    --accent-hover: #9e1b36;
-    --text-main: #ede0de;
-    --text-heading: #fff6e9;
-    --text-muted: #d4b2b7;
-    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+    --bg-outer: #1e1114;
+    --bg-card: #150b0e;
+    --bg-header: linear-gradient(135deg, #473518 0%, #2e220f 100%); /* благородная приглушённая горчица */
+    --logo-title-color: #f0545e;    /* выразительный ало-рубиновый заголовок */
+    --logo-sub-color: #f5dce0;      /* мягкий розовато-кремовый подзаголовок */
+    --menu-bg: #5e1323;             /* глубокий винно-бордовый фон меню */
+    --menu-text: #fdf2e9;           /* светлый кремовый текст пунктов меню */
+    --menu-border-bottom: #a67c2e;  /* тёмная горчично-золотая полоска под меню */
+    --widget-header-bg: #2d141b;    /* выделенная плашка для заголовков окон (RECENT POSTS и др.) */
+    --bg-bar: #6b1426;
+    --bg-bar-dark: #450c18;
+    --bg-code: #100709;
+    --border-color: #6e1c2e;
+    --accent: #e8b454;              /* мягкий горчично-золотой акцент */
+    --accent-hover: #8f1932;
+    --text-main: #eadcdb;
+    --text-heading: #fff5eb;
+    --text-muted: #bfa1a6;
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
 }
 
 /* === 2. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА === */
 body.theme-steel {
-    --bg-outer: #132033;
-    --bg-card: #0e1826;
-    --bg-header: linear-gradient(135deg, #1b2e47 0%, #111e30 100%);
+    --bg-outer: #121e30;
+    --bg-card: #0d1624;
+    --bg-header: linear-gradient(135deg, #1a2c45 0%, #101c2e 100%);
     --logo-title-color: #f4f8fc;
     --logo-sub-color: #7dd3fc;
-    --menu-bg: #1e3a5f;
+    --menu-bg: #1c3659;
     --menu-text: #ffffff;
     --menu-border-bottom: #38bdf8;
+    --widget-header-bg: #16263d;
     --bg-bar: #1e3a5f;
-    --bg-bar-dark: #152944;
-    --bg-code: #0a121d;
+    --bg-bar-dark: #13253d;
+    --bg-code: #09101a;
     --border-color: #2b4c78;
     --accent: #7dd3fc;
     --accent-hover: #2563eb;
     --text-main: #dce6f2;
     --text-heading: #f4f8fc;
     --text-muted: #8ea4bf;
-    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
 }
 
 /* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА === */
 body.theme-teal {
-    --bg-outer: #0e2428;
-    --bg-card: #0a1b1e;
-    --bg-header: linear-gradient(135deg, #13363b 0%, #0b2226 100%);
+    --bg-outer: #0d2125;
+    --bg-card: #09181b;
+    --bg-header: linear-gradient(135deg, #123338 0%, #0a1f23 100%);
     --logo-title-color: #f0faf9;
     --logo-sub-color: #6ee7b7;
-    --menu-bg: #114b52;
+    --menu-bg: #10464d;
     --menu-text: #ffffff;
     --menu-border-bottom: #2dd4bf;
+    --widget-header-bg: #0f292e;
     --bg-bar: #114b52;
-    --bg-bar-dark: #0c353a;
-    --bg-code: #071416;
+    --bg-bar-dark: #0b3035;
+    --bg-code: #061113;
     --border-color: #1c646d;
     --accent: #6ee7b7;
     --accent-hover: #0d9488;
     --text-main: #d8ecea;
     --text-heading: #f0faf9;
     --text-muted: #87aba8;
-    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
 }
 
 /* === СТРУКТУРА И ОБЪЁМ === */
@@ -82,7 +85,7 @@ html, body {
 
 .header {
     background: var(--bg-header) !important;
-    border-bottom: 1px solid var(--menu-border-bottom) !important;
+    border-bottom: 1px solid var(--border-color) !important;
 }
 
 .wrapper,
@@ -103,20 +106,33 @@ html, body {
 .logo__title {
     color: var(--logo-title-color) !important;
     font-weight: 800 !important;
-    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.18);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
 }
 
 .logo__tagline {
     color: var(--logo-sub-color) !important;
-    border-top: 1px solid rgba(43, 7, 14, 0.25) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
     letter-spacing: 1.5px;
     font-weight: 700 !important;
 }
 
-h1, h2, h3, h4, h5, h6,
-.widget__title {
+h1, h2, h3, h4, h5, h6 {
     color: var(--text-heading) !important;
     font-weight: 700 !important;
+}
+
+/* Выделенные плашки для заголовков окон в правой колонке (RECENT POSTS, CATEGORIES, TAGS) */
+.widget__title {
+    background-color: var(--widget-header-bg) !important;
+    color: var(--text-heading) !important;
+    border: 1px solid var(--border-color) !important;
+    border-left: 4px solid var(--accent) !important;
+    padding: 8px 12px !important;
+    margin-bottom: 14px !important;
+    border-radius: 4px !important;
+    font-size: 13px !important;
+    letter-spacing: 0.8px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .post__title a,
@@ -143,8 +159,8 @@ a:hover {
 /* === ПОЛОСА МЕНЮ === */
 .menu {
     background-color: var(--menu-bg) !important;
-    border-top: 1px solid rgba(0, 0, 0, 0.2) !important;
-    border-bottom: 5px solid var(--menu-border-bottom) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-bottom: 4px solid var(--menu-border-bottom) !important;
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -162,7 +178,7 @@ a:hover {
 .menu__link,
 .menu__btn-title {
     color: var(--menu-text) !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
 }
 
 @media screen and (min-width: 767px) {
@@ -173,12 +189,12 @@ a:hover {
     }
 
     .menu__item {
-        border-right: 1px solid rgba(0, 0, 0, 0.15) !important;
+        border-right: 1px solid rgba(255, 255, 255, 0.12) !important;
         border-left: none !important;
     }
 
     .menu__item:first-child {
-        border-left: 1px solid rgba(0, 0, 0, 0.15) !important;
+        border-left: 1px solid rgba(255, 255, 255, 0.12) !important;
     }
 }
 
@@ -189,14 +205,14 @@ a:hover {
 
 .menu__item:hover .menu__link,
 .menu__item--active .menu__link {
-    color: #ffffff !important;
+    color: var(--accent) !important;
 }
 
-/* === ЗНАЧОК ТЕГА ВНИЗУ ПОСТА, КНОПКИ И ТЕГИ === */
+/* === ЗНАЧОК ТЕГА, КНОПКИ И ТЕГИ === */
 .tags__badge {
     background-color: var(--bg-bar) !important;
-    fill: #ffffff !important;
-    color: #ffffff !important;
+    fill: var(--accent) !important;
+    color: var(--accent) !important;
     border: 1px solid var(--border-color) !important;
 }
 
@@ -216,7 +232,7 @@ a:hover {
 .pagination__item--current {
     background-color: var(--accent-hover) !important;
     border-color: var(--accent) !important;
-    color: #ffffff !important;
+    color: var(--accent) !important;
 }
 
 .widget-taglist__link {
@@ -231,10 +247,10 @@ a:hover {
 .widget-taglist__link:hover {
     background-color: var(--accent-hover) !important;
     border-color: var(--accent) !important;
-    color: #ffffff !important;
+    color: var(--accent) !important;
 }
 
-/* === БЛОК ПОИСКА В САЙДБАРЕ === */
+/* === БЛОК ПОИСКА В САЙДБАРЕ (БЕЗ ГОЛУБОГО ФОКУСА) === */
 .widget-search__form {
     background-color: var(--bg-code) !important;
     border: 1px solid var(--border-color) !important;
@@ -253,6 +269,7 @@ a:hover {
 .widget-search__field::placeholder {
     color: var(--text-muted) !important;
 }
+
 .widget-search__field:focus,
 .widget-search__field:focus-visible {
     outline: none !important;
@@ -282,11 +299,6 @@ hr,
 .list__item,
 .widget__item {
     border-color: var(--border-color) !important;
-}
-
-.widget__title {
-    border-bottom: 2px solid var(--border-color) !important;
-    padding-bottom: 6px !important;
 }
 
 .meta,
@@ -394,3 +406,5 @@ hr,
         width: 42% !important;
     }
 }
+
+        
