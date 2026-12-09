@@ -1,19 +1,39 @@
+/* Убираем вылет шапки за пределы экрана на телефоне */
 html, body {
     overflow-x: hidden !important;
     width: 100% !important;
 }
 
-.logo__title {
-    font-size: clamp(11px, 3.2vw, 32px) !important;
-    white-space: nowrap !important;
-}
-
-.header, .logo, .menu, .divider {
+.logo {
+    padding: 18px 12px !important;
     width: 100% !important;
-    max-width: 100% !important;
     box-sizing: border-box !important;
 }
 
+.logo__link,
+.logo__item,
+.logo__text {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+/* Заголовок ровно в 1 строку на любом телефоне (от 320px) и 32px на ПК */
+.logo__title {
+    font-size: clamp(11px, 3.1vw, 32px) !important;
+    white-space: nowrap !important;
+    line-height: 1.2 !important;
+}
+
+/* Чёрная полоса меню ровно во всю ширину контейнера */
+.menu,
+.menu__btn,
+.menu__list {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Картинки по центру и без деформации */
 .post__content img {
     width: 50% !important;
     min-width: 260px;
@@ -23,10 +43,23 @@ html, body {
     margin: 16px auto;
 }
 
+/* Широкий макет только на больших мониторах (от 1200px) */
 @media screen and (min-width: 1200px) {
     .container {
         max-width: 1600px !important;
         width: 90% !important;
+    }
+
+    .logo {
+        padding: 25px !important;
+    }
+
+    .logo__link,
+    .logo__item,
+    .logo__text {
+        display: inline-block !important;
+        width: auto !important;
+        text-align: left !important;
     }
 
     .primary {
