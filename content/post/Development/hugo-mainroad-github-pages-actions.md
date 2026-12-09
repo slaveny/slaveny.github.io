@@ -71,6 +71,10 @@ jobs:
 
 *(Важная деталь: директива `paths-ignore: ['docs/**']` защищает пайплайн от бесконечного цикла, чтобы коммит самого бота в папку `docs/` не запускал повторную сборку).*
 
+Пример выполнения GitActions:
+
+<img weigth=50 alt="Github Actions" src="https://github.com/user-attachments/assets/64bdad75-2f97-436c-8dcc-8cbd8c0d9c11" />
+
 ---
 
 ## 2. Подводный камень: совместимость темы Mainroad с современным Hugo
