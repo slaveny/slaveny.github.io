@@ -1,12 +1,12 @@
 document.addEventListener("DOMContentLoaded", function () {
     const themes = [
-        { id: "steel-blue", label: "🔷 Сине-металлическая", className: "" },
-        { id: "burgundy", label: "🍷 Бордово-горчичная", className: "theme-burgundy" },
+        { id: "burgundy", label: "🍷 Бордово-горчичная", className: "" },
+        { id: "steel-blue", label: "🔷 Сине-металлическая", className: "theme-steel" },
         { id: "teal", label: "🌊 Зелено-синяя", className: "theme-teal" }
     ];
 
     function applyTheme(themeId) {
-        document.body.classList.remove("theme-burgundy", "theme-teal");
+        document.body.classList.remove("theme-steel", "theme-teal");
         const selected = themes.find(t => t.id === themeId) || themes[0];
         if (selected.className) {
             document.body.classList.add(selected.className);
@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    const saved = localStorage.getItem("whishper-theme") || "steel-blue";
+    const saved = localStorage.getItem("whishper-theme") || "burgundy";
     applyTheme(saved);
 
     const footerCopyright = document.querySelector(".footer__copyright");
