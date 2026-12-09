@@ -1,0 +1,16 @@
+.container {
+    max-width: 1600px !important;
+    width: 90% !important;
+}
+
+@media screen and (min-width: 992px) {
+    .primary {
+        -webkit-flex: 1 0 72% !important;
+        flex: 1 0 72% !important;
+    }
+    .sidebar {
+        -webkit-flex: 1 0 25% !important;
+        flex: 1 0 25% !important;
+        margin-left: 3% !important;
+    }
+}
