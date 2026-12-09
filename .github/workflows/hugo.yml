@@ -4,6 +4,12 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'docs/**'
+
+concurrency:
+  group: "hugo-build"
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -12,16 +18,24 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           submodules: true
-      - uses: peaceiris/actions-hugo@v3
+          fetch-depth: 0
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: 'latest'
           extended: true
-      - run: hugo --minify
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add docs/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Build site" && git push)
+
+      - name: Build site
+        run: hugo --minify
+
+      - name: Commit and push generated docs
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@https://github.com"
+          git add docs
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: rebuild hugo site" && git push)
