@@ -2,7 +2,7 @@
 
 > *Looking beyond the horizon — where rigorous engineering meets open-ended exploration.*
 
-This repository hosts the source code and content of **[Whishper Personal Blog Research](https://github.io)** — a personal technical research blog built as a living laboratory for practical experiments, unconventional configurations, and hands-on field notes.
+This repository hosts the source code and content of **[Whishper Personal Blog Research](https://slaveny.github.io)** — a personal technical research blog built as a living laboratory for practical experiments, unconventional configurations, and hands-on field notes.
 
 ## Focus Areas
 
