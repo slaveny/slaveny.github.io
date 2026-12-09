@@ -1,8 +1,8 @@
 document.addEventListener("DOMContentLoaded", function () {
     const themes = [
-        { id: "burgundy", label: "🍷 Бордово-горчичная", className: "" },
-        { id: "steel-blue", label: "🔷 Сине-металлическая", className: "theme-steel" },
-        { id: "teal", label: "🌊 Зелено-синяя", className: "theme-teal" }
+        { id: "titanium", label: "⚙️ Титан и рубин", className: "" },
+        { id: "steel-blue", label: "🔷 Синий металлик", className: "theme-steel" },
+        { id: "teal", label: "🌊 Изумрудный металлик", className: "theme-teal" }
     ];
 
     function applyTheme(themeId) {
@@ -11,14 +11,14 @@ document.addEventListener("DOMContentLoaded", function () {
         if (selected.className) {
             document.body.classList.add(selected.className);
         }
-        localStorage.setItem("whishper-theme", selected.id);
+        localStorage.setItem("whishper-theme-v2", selected.id);
 
         document.querySelectorAll(".theme-toggle-btn").forEach(btn => {
             btn.classList.toggle("is-active", btn.dataset.theme === selected.id);
         });
     }
 
-    const saved = localStorage.getItem("whishper-theme") || "burgundy";
+    const saved = localStorage.getItem("whishper-theme-v2") || "titanium";
     applyTheme(saved);
 
     const footerCopyright = document.querySelector(".footer__copyright");
