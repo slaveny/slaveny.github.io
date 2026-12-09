@@ -1,11 +1,26 @@
-/* Сохраняем правильные пропорции всех картинок на любых экранах */
-.post__content img,
-.content img {
-    height: auto !important;
-    max-width: 100% !important;
+/* 1. Заголовок сайта в одну строку на мобильных экранах и 32px на десктопе */
+.logo__title {
+    font-size: clamp(13px, 3.7vw, 32px) !important;
+    white-space: nowrap !important;
 }
 
-/* На экранах меньше 1200px (телефоны и планшеты) всё остаётся по умолчанию темы Mainroad */
+@media screen and (max-width: 767px) {
+    .logo {
+        padding: 20px 15px !important;
+    }
+}
+
+/* 2. Сохраняем пропорции картинок и ограничиваем их ширину до 50% по центру */
+.post__content img {
+    width: 40% !important;
+    min-width: 280px;
+    max-width: 100%;
+    height: auto !important;
+    display: block;
+    margin: 16px auto;
+}
+
+/* 3. На широких экранах (от 1200px) растягиваем сайт, но фиксируем аккуратную ширину сайдбара */
 @media screen and (min-width: 1200px) {
     .container {
         max-width: 1600px !important;
@@ -13,13 +28,18 @@
     }
 
     .primary {
-        -webkit-flex: 1 0 72% !important;
-        flex: 1 0 72% !important;
+        flex: 1 1 auto !important;
+        width: auto !important;
+        max-width: calc(100% - 340px) !important;
     }
 
     .sidebar {
-        -webkit-flex: 1 0 25% !important;
-        flex: 1 0 25% !important;
-        margin-left: 3% !important;
+        flex: 0 0 300px !important;
+        width: 300px !important;
+        margin-left: 40px !important;
+    }
+
+    .post__content img {
+        width: 40% !important;
     }
 }
