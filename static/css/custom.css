@@ -1,20 +1,20 @@
 /* === 1. ТИТАН И РУБИН (ХОЛОДНЫЙ МЕТАЛЛИК ПОД КРАСНЫЕ КАРТИНКИ) === */
 :root {
     --bg-outer: #1b1f26;            /* холодный оружейный графит */
-    --bg-card: #f8fafc;             /* внутренняя рамка поиска */
+    --bg-card: #12151a;             /* глубокий тёмный титан */
     --bg-header: linear-gradient(135deg, #323946 0%, #1d222b 100%); /* стальной металлик с бликом */
     --logo-title-color: #f8fafc;    /* платиново-белый заголовок */
-    --logo-sub-color: #e22d30;      /* алый подзаголовок */
+    --logo-sub-color: #fb7185;      /* холодный рубиново-розовый подзаголовок */
     --menu-bg: #6b1423;             /* вороненый рубиново-бордовый */
     --menu-text: #f8fafc;           /* серебристо-белый текст меню */
     --menu-border-bottom: #e22d30;  /* алая линия в цвет обложек */
-    --widget-header-bg: #6b1423;  /* металлическая плашка заголовков виджетов */
+    --widget-header-bg: #6b1423;    /* заголовки виджетов */
     --bg-bar: #6b1423;
     --bg-bar-dark: #181c24;
-    --bg-code: #0d1014;             /* внешняя рамка поиска */
+    --bg-code: #0d1014;
     --border-color: #363f4f;        /* стальная рамка с металлическим отблеском */
     --accent: #e22d30;              /* благородный рубиново-серебристый акцент ссылок */
-    --accent-hover: #f8fafc;
+    --accent-hover: #881337;
     --text-main: #e2e8f0;           /* чистый серебристо-белый текст */
     --text-heading: #f8fafc;
     --text-muted: #94a3b8;          /* холодный стальной серый */
@@ -406,22 +406,5 @@ hr,
         width: 42% !important;
     }
 }
-/* Принудительная перекраска всех ссылок внутри статей и списков разделов под активную тему */
-.post__content a,
-.post__content a strong,
-.content a,
-.content a strong {
-    color: var(--accent) !important;
-    transition: color 0.2s ease;
-}
-
-.post__content a:hover,
-.post__content a:hover strong,
-.content a:hover,
-.content a:hover strong {
-    color: var(--text-heading) !important;
-    text-decoration: underline !important;
-}
-
 
         
