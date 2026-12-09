@@ -1,72 +1,76 @@
-/* === 1. ТЕМА ПО УМОЛЧАНИЮ: ОБЪЁМНАЯ БОРДОВО-ГОРЧИЧНАЯ (ПОД КРАСНЫЕ КАРТИНКИ) === */
+/* === 1. БОРДОВО-ГОРЧИЧНАЯ ТЕМА (ПО УМОЛЧАНИЮ — ПО ВАШЕЙ РАЗМЕТКЕ) === */
 :root {
-    --bg-outer: radial-gradient(circle at top center, #260d14 0%, #0d0507 100%);
-    --bg-card: linear-gradient(180deg, #1d0c11 0%, #14080b 100%);
-    --bg-bar: linear-gradient(90deg, #120609 0%, #240c13 50%, #120609 100%);
-    --bg-code: #0f0608;
-    --border-color: #4a1c28;
-    --accent: #f0b44c;          /* тёплое горчичное золото */
-    --accent-crimson: #e22d30;  /* алый цвет из картинок */
-    --accent-hover: #9f1239;
-    --text-main: #f5ebe9;
-    --text-heading: #fff8f6;
-    --text-muted: #c4a4a9;
-    --btn-text-hover: #14080b;
-    --glow-shadow: 0 10px 35px rgba(0, 0, 0, 0.75), 0 0 25px rgba(226, 45, 48, 0.14);
+    --bg-outer: #231317;            /* более светлый дымчато-бордовый фон для объёма */
+    --bg-card: #1a0d10;             /* глубокая тёмно-бордовая карточка контента */
+    --bg-header: linear-gradient(135deg, #3d2e14 0%, #2a1f0d 100%); /* горчичный верх (синий маркер) */
+    --bg-bar: #6b1426;              /* насыщенный бордовый для меню, кнопок и рамок (красный маркер) */
+    --bg-bar-dark: #4a0d1a;
+    --bg-code: #14090c;
+    --border-color: #7c1d32;        /* выразительная бордовая рамка */
+    --accent: #f2c46d;              /* мягкий горчично-золотой для ссылок и подзаголовка */
+    --accent-hover: #9e1b36;        /* благородный рубиново-бордовый hover */
+    --text-main: #ede0de;           /* комфортный светлый текст */
+    --text-heading: #fff6e9;        /* яркие тёпло-кремовые заголовки */
+    --text-muted: #b89b9f;
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
 }
 
-/* === 2. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА (ОБЪЁМНАЯ СТАЛЬ И ЦИАН) === */
+/* === 2. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА (СБАЛАНСИРОВАННАЯ СТАЛЬ) === */
 body.theme-steel {
-    --bg-outer: radial-gradient(circle at top center, #132238 0%, #060a12 100%);
-    --bg-card: linear-gradient(180deg, #111d2e 0%, #0b1320 100%);
-    --bg-bar: linear-gradient(90deg, #070d17 0%, #13253d 50%, #070d17 100%);
-    --bg-code: #080f1a;
-    --border-color: #223854;
-    --accent: #38bdf8;
-    --accent-crimson: #0284c7;
-    --accent-hover: #0369a1;
-    --text-main: #e2e8f0;
-    --text-heading: #f8fafc;
-    --text-muted: #94a3b8;
-    --btn-text-hover: #060a12;
-    --glow-shadow: 0 10px 35px rgba(0, 0, 0, 0.75), 0 0 25px rgba(56, 189, 248, 0.12);
+    --bg-outer: #132033;            /* осветлённый стальной фон, не сливается с меню */
+    --bg-card: #0e1826;
+    --bg-header: linear-gradient(135deg, #1b2e47 0%, #111e30 100%);
+    --bg-bar: #1e3a5f;              /* металлический синий для меню и кнопок */
+    --bg-bar-dark: #152944;
+    --bg-code: #0a121d;
+    --border-color: #2b4c78;
+    --accent: #7dd3fc;              /* спокойный серебристо-голубой для ссылок */
+    --accent-hover: #2563eb;        /* глубокий кобальтовый hover */
+    --text-main: #dce6f2;
+    --text-heading: #f4f8fc;
+    --text-muted: #8ea4bf;
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
 }
 
-/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА (ГЛУБОКИЙ ИЗУМРУД / ТИЛ) === */
+/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА (ГЛУБОКИЙ ТИЛ / МОРСКОЙ МЕТАЛЛИК) === */
 body.theme-teal {
-    --bg-outer: radial-gradient(circle at top center, #0d2b2e 0%, #040d0e 100%);
-    --bg-card: linear-gradient(180deg, #0e2427 0%, #081719 100%);
-    --bg-bar: linear-gradient(90deg, #051113 0%, #103236 50%, #051113 100%);
-    --bg-code: #061315;
-    --border-color: #1b464c;
-    --accent: #2dd4bf;
-    --accent-crimson: #0d9488;
-    --accent-hover: #0f766e;
-    --text-main: #e2f1f0;
-    --text-heading: #f4fbfb;
-    --text-muted: #8fb3b0;
-    --btn-text-hover: #040d0e;
-    --glow-shadow: 0 10px 35px rgba(0, 0, 0, 0.75), 0 0 25px rgba(45, 212, 191, 0.12);
+    --bg-outer: #0e2428;            /* осветлённый морской фон */
+    --bg-card: #0a1b1e;
+    --bg-header: linear-gradient(135deg, #13363b 0%, #0b2226 100%);
+    --bg-bar: #114b52;              /* насыщенный сине-зелёный для меню и кнопок */
+    --bg-bar-dark: #0c353a;
+    --bg-code: #071416;
+    --border-color: #1c646d;
+    --accent: #6ee7b7;              /* мягкий мятно-бирюзовый для ссылок */
+    --accent-hover: #0d9488;        /* глубокий изумрудный hover */
+    --text-main: #d8ecea;
+    --text-heading: #f0faf9;
+    --text-muted: #87aba8;
+    --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
 }
 
-/* === БАЗОВАЯ СТРУКТУРА И ОБЪЁМ === */
+/* === СТРУКТУРА И ОБЪЁМ === */
 html, body {
     overflow-x: hidden !important;
     width: 100% !important;
-    background: var(--bg-outer) !important;
-    background-attachment: fixed !important;
+    background-color: var(--bg-outer) !important;
     color: var(--text-main) !important;
 }
 
 .container--outer {
-    background: var(--bg-card) !important;
+    background-color: var(--bg-card) !important;
     border: 1px solid var(--border-color) !important;
     box-shadow: var(--glow-shadow) !important;
     border-radius: 6px !important;
     overflow: hidden !important;
 }
 
-.header,
+/* Горчичная шапка (синий маркер) */
+.header {
+    background: var(--bg-header) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
 .wrapper,
 .footer--content {
     background: transparent !important;
@@ -81,41 +85,50 @@ html, body {
     margin: 0 !important;
 }
 
+/* === ЗАГОЛОВКИ И ССЫЛКИ (ЧЁТКИЙ КОНТРАСТ) === */
 h1, h2, h3, h4, h5, h6,
 .logo__title,
-.post__title a,
-.list__title a,
 .widget__title {
     color: var(--text-heading) !important;
-    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    font-weight: 700 !important;
+}
+
+.post__title a,
+.list__title a {
+    color: var(--text-heading) !important;
+    transition: color 0.2s ease;
+}
+
+.post__title a:hover,
+.list__title a:hover {
+    color: var(--accent) !important;
+    text-decoration: none !important;
 }
 
 a {
     color: var(--accent);
+    transition: color 0.2s ease;
 }
 
-a:hover,
-.post__title a:hover,
-.list__title a:hover {
-    color: var(--accent) !important;
-    text-decoration: underline;
+a:hover {
+    color: var(--text-heading) !important;
 }
 
 .logo__tagline {
     color: var(--accent) !important;
-    border-top: 1px solid var(--border-color) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
     letter-spacing: 1.5px;
 }
 
-/* === МЕНЮ БЕЗ ПУСТОТ И ЛИШНИХ ОТСТУПОВ === */
+/* === БОРДОВАЯ ПОЛОСА МЕНЮ (КРАСНЫЙ МАРКЕР) === */
 .menu {
-    background: var(--bg-bar) !important;
+    background-color: var(--bg-bar) !important;
     border-top: 1px solid var(--border-color) !important;
-    border-bottom: 3px solid var(--accent-crimson) !important;
+    border-bottom: 3px solid var(--accent) !important;
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
 }
 
 .menu__btn,
@@ -126,41 +139,86 @@ a:hover,
     padding: 0 !important;
 }
 
+.menu__link {
+    color: #ffffff !important;
+}
+
 @media screen and (min-width: 767px) {
     .menu__list {
         display: flex !important;
         justify-content: flex-start !important;
-        padding: 0 15px !important;
+        padding: 0 20px !important;
     }
 
     .menu__item {
-        border-right: 1px solid var(--border-color) !important;
+        border-right: 1px solid rgba(255, 255, 255, 0.15) !important;
         border-left: none !important;
     }
 
     .menu__item:first-child {
-        border-left: 1px solid var(--border-color) !important;
+        border-left: 1px solid rgba(255, 255, 255, 0.15) !important;
     }
 }
 
 .menu__item:hover,
-.menu__item--active,
+.menu__item--active {
+    background-color: var(--accent-hover) !important;
+}
+
+/* === КНОПКИ READ MORE И ТЕГИ (КРАСНЫЙ МАРКЕР) === */
+.btn,
+.list__footer-readmore {
+    background-color: var(--bg-bar) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 4px !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
 .btn:hover,
-.widget-taglist__link:hover,
+.list__footer-readmore:hover,
 .pagination__item--current {
-    background: var(--accent-hover) !important;
+    background-color: var(--accent-hover) !important;
+    border-color: var(--accent) !important;
     color: #ffffff !important;
 }
 
-.btn {
-    background: var(--bg-bar) !important;
+.widget-taglist__link {
+    background-color: var(--bg-bar-dark) !important;
     color: var(--text-heading) !important;
     border: 1px solid var(--border-color) !important;
     border-radius: 4px !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    margin: 0 5px 6px 0 !important;
+    transition: all 0.2s ease;
 }
 
-/* === БЛОКИ КОДА, КАРТИНКИ И ВИДЖЕТЫ === */
+.widget-taglist__link:hover {
+    background-color: var(--accent-hover) !important;
+    border-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+
+/* === ИСПРАВЛЕНИЕ БЕЛОГО БЛОКА ПОИСКА В САЙДБАРЕ === */
+.widget-search__form {
+    background-color: var(--bg-code) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 4px !important;
+    padding: 10px !important;
+}
+
+.widget-search__field {
+    background-color: var(--bg-card) !important;
+    color: var(--text-heading) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 3px !important;
+    padding: 6px 10px !important;
+}
+
+.widget-search__field::placeholder {
+    color: var(--text-muted) !important;
+}
+
+/* === БЛОКИ КОДА, ЦИТАТЫ, РАМКИ И ПОДВАЛ === */
 pre, code {
     background-color: var(--bg-code) !important;
     border: 1px solid var(--border-color) !important;
@@ -173,17 +231,20 @@ code {
 }
 
 blockquote {
-    border-left: 4px solid var(--accent-crimson) !important;
+    border-left: 4px solid var(--bg-bar) !important;
     background-color: var(--bg-code) !important;
     padding: 12px 16px !important;
-    border-radius: 0 4px 4px 0;
 }
 
 hr,
 .list__item,
-.widget__item,
-.widget__title {
+.widget__item {
     border-color: var(--border-color) !important;
+}
+
+.widget__title {
+    border-bottom: 2px solid var(--border-color) !important;
+    padding-bottom: 6px !important;
 }
 
 .meta,
@@ -192,21 +253,13 @@ hr,
     color: var(--text-muted) !important;
 }
 
-.widget-taglist__link,
-.widget-search__field {
-    background-color: var(--bg-code) !important;
-    color: var(--text-main) !important;
-    border: 1px solid var(--border-color) !important;
-    border-radius: 4px !important;
-}
-
 .footer {
-    background: var(--bg-bar) !important;
-    border-top: 1px solid var(--border-color) !important;
+    background-color: var(--bg-bar-dark) !important;
+    border-top: 2px solid var(--border-color) !important;
     padding: 20px 25px !important;
 }
 
-/* Кнопки переключения тем в подвале */
+/* Переключатель тем в подвале */
 .theme-switcher-wrap {
     margin-top: 12px;
     display: flex;
@@ -215,9 +268,9 @@ hr,
 }
 
 .theme-toggle-btn {
-    background: rgba(0, 0, 0, 0.3) !important;
-    color: var(--accent) !important;
-    border: 1px solid var(--accent) !important;
+    background-color: var(--bg-card) !important;
+    color: var(--text-heading) !important;
+    border: 1px solid var(--border-color) !important;
     padding: 6px 14px !important;
     border-radius: 4px !important;
     font-size: 12px !important;
@@ -228,12 +281,12 @@ hr,
 
 .theme-toggle-btn:hover,
 .theme-toggle-btn.is-active {
-    background: var(--accent) !important;
-    color: var(--btn-text-hover) !important;
-    box-shadow: 0 0 12px var(--accent);
+    background-color: var(--bg-bar) !important;
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
 }
 
-/* === АДАПТИВНАЯ ШАПКА И ОБЪЁМНЫЕ РАМКИ КАРТИНОК === */
+/* === АДАПТИВНАЯ ШАПКА И КАРТИНКИ === */
 .logo {
     padding: 20px 15px !important;
     width: 100% !important;
