@@ -1,13 +1,15 @@
-.container {
-    max-width: 1600px !important;
-    width: 90% !important;
-}
+/* На экранах меньше 1200px (телефоны и планшеты) всё остаётся по умолчанию темы Mainroad */
+@media screen and (min-width: 1200px) {
+    .container {
+        max-width: 1600px !important;
+        width: 90% !important;
+    }
 
-@media screen and (min-width: 992px) {
     .primary {
         -webkit-flex: 1 0 72% !important;
         flex: 1 0 72% !important;
     }
+
     .sidebar {
         -webkit-flex: 1 0 25% !important;
         flex: 1 0 25% !important;
