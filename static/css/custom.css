@@ -406,5 +406,22 @@ hr,
         width: 42% !important;
     }
 }
+/* Принудительная перекраска всех ссылок внутри статей и списков разделов под активную тему */
+.post__content a,
+.post__content a strong,
+.content a,
+.content a strong {
+    color: var(--accent) !important;
+    transition: color 0.2s ease;
+}
+
+.post__content a:hover,
+.post__content a:hover strong,
+.content a:hover,
+.content a:hover strong {
+    color: var(--text-heading) !important;
+    text-decoration: underline !important;
+}
+
 
         
