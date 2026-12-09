@@ -1,26 +1,19 @@
-/* 1. Заголовок сайта строго в одну строку без растягивания ширины экрана */
-.logo__title {
-    font-size: clamp(11px, 3.3vw, 32px) !important;
-    white-space: nowrap !important;
-    display: block !important;
+html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
 }
 
-.header,
-.logo,
-.menu,
-.divider {
+.logo__title {
+    font-size: clamp(11px, 3.2vw, 32px) !important;
+    white-space: nowrap !important;
+}
+
+.header, .logo, .menu, .divider {
     width: 100% !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
 
-@media screen and (max-width: 767px) {
-    .logo {
-        padding: 18px 12px !important;
-    }
-}
-
-/* 2. Сохраняем пропорции картинок и ограничиваем их ширину до 50% по центру */
 .post__content img {
     width: 50% !important;
     min-width: 260px;
@@ -30,7 +23,6 @@
     margin: 16px auto;
 }
 
-/* 3. На широких экранах (от 1200px) растягиваем сайт, но фиксируем аккуратную ширину сайдбара */
 @media screen and (min-width: 1200px) {
     .container {
         max-width: 1600px !important;
