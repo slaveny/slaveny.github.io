@@ -16,8 +16,9 @@ publishDir = "docs"
   pager = true
   post_meta = ["date", "categories"] # Order of post meta information
   mainSections = ["post", "docs"]
-  #New css
+  #New css and js
   customCSS = ["css/custom.css"]
+  customJS = ["js/theme-switch.js"]
 
 [Params.Author]
   name = "Larisa Whishper"
