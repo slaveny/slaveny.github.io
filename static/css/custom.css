@@ -1,48 +1,63 @@
-/* === 1. БОРДОВО-ГОРЧИЧНАЯ ТЕМА (ПО УМОЛЧАНИЮ — ПО ВАШЕЙ РАЗМЕТКЕ) === */
+/* === 1. ГОРЧИЧНО-БОРДОВАЯ ТЕМА (ПО УМОЛЧАНИЮ — ПО ВАШЕЙ РАЗМЕТКЕ) === */
 :root {
-    --bg-outer: #231317;            /* более светлый дымчато-бордовый фон для объёма */
-    --bg-card: #1a0d10;             /* глубокая тёмно-бордовая карточка контента */
-    --bg-header: linear-gradient(135deg, #3d2e14 0%, #2a1f0d 100%); /* горчичный верх (синий маркер) */
-    --bg-bar: #6b1426;              /* насыщенный бордовый для меню, кнопок и рамок (красный маркер) */
+    --bg-outer: #231317;
+    --bg-card: #1a0d10;
+    --bg-header: linear-gradient(135deg, #d6a224 0%, #b58312 100%); /* горчичный фон шапки (1) */
+    --logo-title-color: #7a091a;    /* красный заголовок (RED!) */
+    --logo-sub-color: #fce7eb;      /* розоватый подзаголовок (2) */
+    --menu-bg: #e5b232;             /* жёлто-горчичное меню (3) */
+    --menu-text: #2b070e;           /* контрастный тёмно-бордовый текст пунктов меню */
+    --menu-border-bottom: #634606;  /* тёмная горчичная полоска под меню (3) */
+    --bg-bar: #6b1426;              /* бордовый для кнопок, значка тега и рамок */
     --bg-bar-dark: #4a0d1a;
     --bg-code: #14090c;
-    --border-color: #7c1d32;        /* выразительная бордовая рамка */
-    --accent: #f2c46d;              /* мягкий горчично-золотой для ссылок и подзаголовка */
-    --accent-hover: #9e1b36;        /* благородный рубиново-бордовый hover */
-    --text-main: #ede0de;           /* комфортный светлый текст */
-    --text-heading: #fff6e9;        /* яркие тёпло-кремовые заголовки */
-    --text-muted: #b89b9f;
+    --border-color: #7c1d32;
+    --accent: #f2c46d;
+    --accent-hover: #9e1b36;
+    --text-main: #ede0de;
+    --text-heading: #fff6e9;
+    --text-muted: #d4b2b7;
     --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
 }
 
-/* === 2. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА (СБАЛАНСИРОВАННАЯ СТАЛЬ) === */
+/* === 2. СИНЕ-МЕТАЛЛИЧЕСКАЯ ТЕМА === */
 body.theme-steel {
-    --bg-outer: #132033;            /* осветлённый стальной фон, не сливается с меню */
+    --bg-outer: #132033;
     --bg-card: #0e1826;
     --bg-header: linear-gradient(135deg, #1b2e47 0%, #111e30 100%);
-    --bg-bar: #1e3a5f;              /* металлический синий для меню и кнопок */
+    --logo-title-color: #f4f8fc;
+    --logo-sub-color: #7dd3fc;
+    --menu-bg: #1e3a5f;
+    --menu-text: #ffffff;
+    --menu-border-bottom: #38bdf8;
+    --bg-bar: #1e3a5f;
     --bg-bar-dark: #152944;
     --bg-code: #0a121d;
     --border-color: #2b4c78;
-    --accent: #7dd3fc;              /* спокойный серебристо-голубой для ссылок */
-    --accent-hover: #2563eb;        /* глубокий кобальтовый hover */
+    --accent: #7dd3fc;
+    --accent-hover: #2563eb;
     --text-main: #dce6f2;
     --text-heading: #f4f8fc;
     --text-muted: #8ea4bf;
     --glow-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
 }
 
-/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА (ГЛУБОКИЙ ТИЛ / МОРСКОЙ МЕТАЛЛИК) === */
+/* === 3. ЗЕЛЕНО-СИНЯЯ ТЕМА === */
 body.theme-teal {
-    --bg-outer: #0e2428;            /* осветлённый морской фон */
+    --bg-outer: #0e2428;
     --bg-card: #0a1b1e;
     --bg-header: linear-gradient(135deg, #13363b 0%, #0b2226 100%);
-    --bg-bar: #114b52;              /* насыщенный сине-зелёный для меню и кнопок */
+    --logo-title-color: #f0faf9;
+    --logo-sub-color: #6ee7b7;
+    --menu-bg: #114b52;
+    --menu-text: #ffffff;
+    --menu-border-bottom: #2dd4bf;
+    --bg-bar: #114b52;
     --bg-bar-dark: #0c353a;
     --bg-code: #071416;
     --border-color: #1c646d;
-    --accent: #6ee7b7;              /* мягкий мятно-бирюзовый для ссылок */
-    --accent-hover: #0d9488;        /* глубокий изумрудный hover */
+    --accent: #6ee7b7;
+    --accent-hover: #0d9488;
     --text-main: #d8ecea;
     --text-heading: #f0faf9;
     --text-muted: #87aba8;
@@ -65,10 +80,9 @@ html, body {
     overflow: hidden !important;
 }
 
-/* Горчичная шапка (синий маркер) */
 .header {
     background: var(--bg-header) !important;
-    border-bottom: 1px solid var(--border-color) !important;
+    border-bottom: 1px solid var(--menu-border-bottom) !important;
 }
 
 .wrapper,
@@ -85,9 +99,21 @@ html, body {
     margin: 0 !important;
 }
 
-/* === ЗАГОЛОВКИ И ССЫЛКИ (ЧЁТКИЙ КОНТРАСТ) === */
+/* === ЗАГОЛОВКИ И ШАПКА === */
+.logo__title {
+    color: var(--logo-title-color) !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.18);
+}
+
+.logo__tagline {
+    color: var(--logo-sub-color) !important;
+    border-top: 1px solid rgba(43, 7, 14, 0.25) !important;
+    letter-spacing: 1.5px;
+    font-weight: 700 !important;
+}
+
 h1, h2, h3, h4, h5, h6,
-.logo__title,
 .widget__title {
     color: var(--text-heading) !important;
     font-weight: 700 !important;
@@ -114,17 +140,11 @@ a:hover {
     color: var(--text-heading) !important;
 }
 
-.logo__tagline {
-    color: var(--accent) !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
-    letter-spacing: 1.5px;
-}
-
-/* === БОРДОВАЯ ПОЛОСА МЕНЮ (КРАСНЫЙ МАРКЕР) === */
+/* === ПОЛОСА МЕНЮ === */
 .menu {
-    background-color: var(--bg-bar) !important;
-    border-top: 1px solid var(--border-color) !important;
-    border-bottom: 3px solid var(--accent) !important;
+    background-color: var(--menu-bg) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.2) !important;
+    border-bottom: 5px solid var(--menu-border-bottom) !important;
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -139,8 +159,10 @@ a:hover {
     padding: 0 !important;
 }
 
-.menu__link {
-    color: #ffffff !important;
+.menu__link,
+.menu__btn-title {
+    color: var(--menu-text) !important;
+    font-weight: 800 !important;
 }
 
 @media screen and (min-width: 767px) {
@@ -151,12 +173,12 @@ a:hover {
     }
 
     .menu__item {
-        border-right: 1px solid rgba(255, 255, 255, 0.15) !important;
+        border-right: 1px solid rgba(0, 0, 0, 0.15) !important;
         border-left: none !important;
     }
 
     .menu__item:first-child {
-        border-left: 1px solid rgba(255, 255, 255, 0.15) !important;
+        border-left: 1px solid rgba(0, 0, 0, 0.15) !important;
     }
 }
 
@@ -165,7 +187,20 @@ a:hover {
     background-color: var(--accent-hover) !important;
 }
 
-/* === КНОПКИ READ MORE И ТЕГИ (КРАСНЫЙ МАРКЕР) === */
+.menu__item:hover .menu__link,
+.menu__item--active .menu__link {
+    color: #ffffff !important;
+}
+
+/* === ЗНАЧОК ТЕГА ВНИЗУ ПОСТА, КНОПКИ И ТЕГИ === */
+.tags__badge {
+    background-color: var(--bg-bar) !important;
+    fill: #ffffff !important;
+    color: #ffffff !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.tags__link,
 .btn,
 .list__footer-readmore {
     background-color: var(--bg-bar) !important;
@@ -175,6 +210,7 @@ a:hover {
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
+.tags__link:hover,
 .btn:hover,
 .list__footer-readmore:hover,
 .pagination__item--current {
@@ -198,7 +234,7 @@ a:hover {
     color: #ffffff !important;
 }
 
-/* === ИСПРАВЛЕНИЕ БЕЛОГО БЛОКА ПОИСКА В САЙДБАРЕ === */
+/* === БЛОК ПОИСКА В САЙДБАРЕ === */
 .widget-search__form {
     background-color: var(--bg-code) !important;
     border: 1px solid var(--border-color) !important;
@@ -217,8 +253,14 @@ a:hover {
 .widget-search__field::placeholder {
     color: var(--text-muted) !important;
 }
+.widget-search__field:focus,
+.widget-search__field:focus-visible {
+    outline: none !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 2px var(--accent) !important;
+}
 
-/* === БЛОКИ КОДА, ЦИТАТЫ, РАМКИ И ПОДВАЛ === */
+/* === КОД, ЦИТАТЫ, РАМКИ И ПОДВАЛ === */
 pre, code {
     background-color: var(--bg-code) !important;
     border: 1px solid var(--border-color) !important;
@@ -259,7 +301,7 @@ hr,
     padding: 20px 25px !important;
 }
 
-/* Переключатель тем в подвале */
+/* Кнопки переключения тем в подвале */
 .theme-switcher-wrap {
     margin-top: 12px;
     display: flex;
