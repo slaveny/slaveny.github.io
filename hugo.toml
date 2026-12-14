@@ -1,4 +1,4 @@
-baseurl = "https://slaveny.github.io/"
+baseURL = "https://lw-research.is-a-dev"
 title = "Larisa Whishper Personal blog research"
 languageCode = "ru-ru"
 pagination.pagerSize = "10" # Number of posts per page
