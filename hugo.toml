@@ -1,6 +1,6 @@
 baseURL = "https://lw-research.is-a.dev"
 title = "Larisa Whishper Personal blog research"
-languageCode = "ru-ru"
+locale = "ru-ru"
 pagination.pagerSize = 10 # Number of posts per page
 theme = "mainroad"
 disqusShortname = "" # Enable comments by entering your Disqus shortname
