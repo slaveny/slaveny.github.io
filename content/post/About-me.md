@@ -1,6 +1,6 @@
 ---
 title: "About Me"
-weight: 5
+weight: 7
 description: ""
 date: "2025-05-25T17:31:17+03:00"
 thumbnail: ""
@@ -11,7 +11,7 @@ tags:
 menu:
   main:
     name: About Me
-    weight: 5
+    weight: 7
 ---
 
 Добро пожаловать в **Larisa Whishper Personal Blog Research** — мой личный исследовательский блог, созданный под девизом «Взгляд за горизонт».
