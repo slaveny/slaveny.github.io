@@ -20,6 +20,6 @@ menu:
 В этом разделе я разбираю актуальные новости и резонансные события сквозь призму рынка труда, подготовки кадров и реальных рабочих процессов.
 
 **Список статей раздела:**
-<img alt="Разрыв между образованием и индустрией" src="news-career-bridge.png" style="width: 50%; min-width: 280px; max-width: 100%; height: auto; display: block; margin: 16px auto;" />
+<img alt="Разрыв между образованием и индустрией" src="picture/news-career-bridge.png" style="width: 50%; min-width: 280px; max-width: 100%; height: auto; display: block; margin: 16px auto;" />
 
 {{< taglist tag="News" >}}
