@@ -1,6 +1,6 @@
 ---
 title: "Sound"
-weight: 4
+weight: 6
 description: ""
 date: "2025-05-25T17:31:17+03:00"
 thumbnail: ""
